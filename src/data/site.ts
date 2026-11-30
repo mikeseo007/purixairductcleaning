@@ -31,12 +31,10 @@ export const site = {
     days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
   },
   social: {
-    facebook: 'https://www.facebook.com/purixairductcleaningcapecoral/',
-    instagram: 'https://www.instagram.com/purixairductcleaningcapecoral/',
-    youtube: 'https://www.youtube.com/@PurixAirDuctCleaningCapeCoral',
-    tiktok: 'https://www.tiktok.com/@purixairductcleaning',
-    pinterest: 'https://www.pinterest.com/purixairductcleaningcapecoral/',
-    x: 'https://x.com/PurixAirDuct',
+    facebook: 'https://www.facebook.com/p/Purix-Air-Duct-Cleaning-61589168306271/',
+    linkedin: 'https://www.linkedin.com/company/purixairductcleaning',
+    pinterest: 'https://www.pinterest.com/purixairductcleaningfl/',
+    instagram: 'https://www.instagram.com/purixairductcleaning/',
   },
 };
 
