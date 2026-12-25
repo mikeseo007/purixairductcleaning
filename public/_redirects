@@ -1,3 +1,8 @@
+# gs-tools: /blogs/ moved to /blog/
+/blogs           /blog/                 301
+/blogs/*         /blog/:splat           301
+/blogs-images/*  /blog-images/:splat    301
+
 # gs-tools: duplicate post removed
-/blogs/air-duct-cleaning-ductwork-repair/  /blogs/air-duct-cleaning-vs-ductwork-repair-miami/  301
-/blogs/dryer-vent-cleaning-cost/  /blogs/dryer-vent-cleaning-cost-miami/  301
+/blog/air-duct-cleaning-ductwork-repair/  /blog/air-duct-cleaning-vs-ductwork-repair-miami/  301
+/blog/dryer-vent-cleaning-cost/  /blog/dryer-vent-cleaning-cost-miami/  301
