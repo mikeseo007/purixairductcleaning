@@ -109,8 +109,8 @@
       font-weight: 800;
     }
     .gs-blog-date { font-size: 0.95rem; opacity: .7; margin: 0 0 1.25em; text-align: center; }
-    .gs-blog-main img { max-width: 100%; height: auto; }
-    .gs-blog-hero { width: 100%; height: auto; border-radius: 8px; margin: 0 0 1.5em; }
+    .gs-blog-main img { max-width: 100%; width: auto; height: auto; max-height: min(420px, 56vh); object-fit: contain; display: block; margin-left: auto; margin-right: auto; }
+    .gs-blog-hero { max-width: 100%; width: auto; height: auto; max-height: min(420px, 56vh); object-fit: contain; border-radius: 8px; display: block; margin: 0 auto 1.5em; }
     .gs-fallback-top {
       display: flex; justify-content: space-between; align-items: center; gap: 16px;
       flex-wrap: wrap; padding: 14px 24px; border-bottom: 1px solid rgba(0,0,0,.08);
@@ -129,6 +129,19 @@
     }
   </style>
   <link rel="stylesheet" href="https://purixairductcleaning.com/blog/_chrome/site.css">
+<style id="gs-photo-fit">
+/* gs-photo-fit */
+img.wp-post-image,.wp-post-image,.post-thumbnail img,.attachment-post-thumbnail,
+.wp-block-post-featured-image img,.elementor-widget-theme-post-featured-image img,
+.featured-image img,.single-featured-image img,.et_post_meta_wrapper>img,
+.et_pb_post .et_post_meta_wrapper img,.et_pb_image img,.gs-blog-hero,
+.gsmg-blog-article img,.gsmg-blog-article figure img,.entry-content img,
+.gs-blog-main img{
+max-width:100% !important;width:auto !important;height:auto !important;
+max-height:min(420px,56vh) !important;object-fit:contain !important;
+object-position:center center !important;display:block !important;
+margin-left:auto !important;margin-right:auto !important;}
+</style>
 </head>
 <body class="pb-[calc(6.25rem+env(safe-area-inset-bottom))] lg:pb-0">
   <div class="scroll-progress" aria-hidden="true"></div> <a href="https://purixairductcleaning.com/#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded focus:bg-white focus:px-4 focus:py-2">
